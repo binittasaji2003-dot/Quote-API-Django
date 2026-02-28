@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quote of the Day</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: linear-gradient(to right, #4e73df, #1cc88a);
+            height: 100vh;
+        }
+        .quote-card {
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container d-flex justify-content-center align-items-center" style="height:100vh;">
+    
+    <div class="card shadow-lg p-4 text-center quote-card" style="max-width:600px;">
+        
+        <h2 class="mb-4 text-primary">✨ Quote of the Day ✨</h2>
+
+        <blockquote class="blockquote">
+            <p class="fs-4">"{{ quote }}"</p>
+        </blockquote>
+
+        <footer class="blockquote-footer mt-3 fs-5">
+            {{ author }}
+        </footer>
+
+        <div class="mt-4">
+            <a href="" class="btn btn-success">🔄 Refresh Quote</a>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
